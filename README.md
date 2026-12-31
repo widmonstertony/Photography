@@ -44,3 +44,10 @@ scan for committed credentials. A merge to `main` builds an immutable four-file
 service release and deploys it through the Photography repository's own
 short-lived GitHub OIDC role and forced-command SSH account. No AWS access key,
 server operator key, GitHub App private key, or photograph is stored in Actions.
+
+
+## Software license
+
+Original publisher code and tests by widmonstertony under uploader/ may be used, modified and distributed commercially under the [MIT License](uploader/LICENSE). Keep the copyright and permission notice in all copies or substantial portions of the software.
+
+Photographs, previews and gallery content are excluded. [RIGHTS.md](RIGHTS.md) remains in effect. No rights to the media are granted by the software license.
